@@ -1,30 +1,30 @@
 {
-    "name": "craft-platform",
-    "version": "0.1.0",
-    "private": true,
-    "workspaces": [
-        "apps/*",
-        "packages/*"
-    ],
-    "scripts": {
-        "dev": "turbo run dev --filter=@craft/frontend --filter=@craft/backend",
-        "build": "turbo run build",
-        "test": "node --test scripts/check-migration-numbering.test.js && turbo run test",
-        "lint": "node scripts/check-migration-numbering.js && turbo run lint",
-        "format": "prettier --write \"**/*.{ts,tsx,md}\""
-    },
-    "devDependencies": {
-        "@fast-check/vitest": "^0.4.1",
-        "@turbo/gen": "^1.11.2",
-        "eslint": "^8.57.1",
-        "eslint-config-prettier": "^9.1.0",
-        "fast-check": "^4.6.0",
-        "prettier": "^3.1.1",
-        "turbo": "^1.13.4",
-        "typescript": "^5.3.3"
-    },
-    "packageManager": "npm@10.2.4",
-    "engines": {
-        "node": ">=18.17.0"
-    }
+  "name": "craft-platform",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "node init && turbo run dev --filter=@craft/frontend --filter=@craft/backend",
+    "build": "node init && turbo run build",
+    "test": "node --test scripts/check-migration-numbering.test.js && turbo run test",
+    "lint": "node scripts/check-migration-numbering.js && turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\""
+  },
+  "devDependencies": {
+    "@fast-check/vitest": "^0.4.1",
+    "@turbo/gen": "^1.11.2",
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^10.1.8",
+    "fast-check": "^4.6.0",
+    "prettier": "^3.1.1",
+    "turbo": "^1.13.4",
+    "typescript": "^5.3.3"
+  },
+  "packageManager": "npm@10.2.4",
+  "engines": {
+    "node": ">=18.17.0"
+  }
 }
